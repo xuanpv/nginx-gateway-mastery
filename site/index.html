@@ -265,20 +265,19 @@
 
 <h1 id="01-tong-quan-nginx-application-gateway">01. Tổng quan Nginx Application Gateway</h1>
 <p>Bài học này giúp bạn hiểu luồng đi của Request.</p>
-<pre><code class="language-mermaid">graph TD
+<pre class="mermaid"><code>graph TD
     Client[📱 Client] --&gt; Nginx_Gateway[🔒 Nginx Gateway]
     Nginx_Gateway --&gt; Backend_API[💻 Backend API]
 
     subgraph Docs_Box [📌 Các vị trí file cấu hình cần kiểm tra]
         direction TB
-        InfoCard[&quot;&lt;b&gt;Thư mục bao hàm phổ biến:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;• /etc/nginx/conf.d/*.conf&quot;]
+        InfoCard["&lt;b&gt;Thư mục bao hàm phổ biến:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;• /etc/nginx/conf.d/*.conf"]
     end
 
     Nginx_Gateway -.- Docs_Box
 
     style Docs_Box fill:#f8f9fa,stroke:#0d6efd,stroke-width:1px
-    style InfoCard fill:#ffffff,stroke:#e0e0e0,text-align:left
-</code></pre>
+    style InfoCard fill:#ffffff,stroke:#e0e0e0,text-align:left</code></pre>
 
 
 
@@ -332,6 +331,8 @@
     
     
       <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
       
     
   </body>

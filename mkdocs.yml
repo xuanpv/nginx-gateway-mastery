@@ -1,5 +1,5 @@
 site_name: Nginx Gateway Mastery
-site_url: [https://xuanpv.github.io/nginx-gateway-mastery/](https://xuanpv.github.io/nginx-gateway-mastery/)
+site_url: https://xuanpv.github.io/nginx-gateway-mastery/
 site_description: Tài liệu học tập Nginx Application Gateway
 site_author: xuanpv
 
@@ -15,7 +15,7 @@ markdown_extensions:
           format: !!python/name:pymdownx.superfences.fence_code_format
 
 extra_javascript:
-  - [https://unpkg.com/mermaid@10/dist/mermaid.min.js](https://unpkg.com/mermaid@10/dist/mermaid.min.js)
+  - https://unpkg.com/mermaid@10/dist/mermaid.min.js
 
 nav:
   - Tổng quan: index.md
