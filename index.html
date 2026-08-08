@@ -65,11 +65,6 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
-        
-        <a href="#01-tong-quan-nginx-application-gateway" class="md-skip">
-          Bỏ qua
-        </a>
-      
     </div>
     <div data-md-component="announce">
       
@@ -204,8 +199,6 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
-        
-      
       
       <a href="." class="md-nav__link md-nav__link--active">
         
@@ -245,8 +238,6 @@
   
   
   
-    
-  
   
 </nav>
                   </div>
@@ -263,26 +254,22 @@
 
 
 
-<h1 id="01-tong-quan-nginx-application-gateway">01. Tổng quan Nginx Application Gateway</h1>
-<p>Bài học này giúp bạn hiểu luồng đi của Request.</p>
-<p>```mermaid
-graph TD
+  <h1>Tổng quan</h1>
+
+<pre class="mermaid"><code>graph TD
     %% Luồng đi chính
     Client[📱 Client] --&gt; Nginx_Gateway[🔒 Nginx Gateway]
-    Nginx_Gateway --&gt; Backend_API[💻 Backend API]</p>
-<pre><code>%% Tạo thẻ Box chứa văn bản
-subgraph Docs_Box [📌 Các vị trí file cấu hình cần kiểm tra]
-    direction TB
-    InfoCard["&lt;b&gt;Thư mục bao hàm phổ biến:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;• &lt;b&gt;/etc/nginx/conf.d/*.conf&lt;/b&gt; (Phổ biến nhất trên CentOS/RHEL/Oracle Linux)&lt;br/&gt;&lt;br/&gt;• &lt;b&gt;/etc/nginx/sites-enabled/*&lt;/b&gt; hoặc &lt;b&gt;/etc/nginx/sites-available/*&lt;/b&gt; (Phổ biến trên Ubuntu/Debian)&lt;br/&gt;&lt;br/&gt;• &lt;b&gt;File cấu hình SSL/TLS, Header, Security:&lt;/b&gt; Các file như /etc/nginx/snippets/*.conf hoặc /etc/nginx/ssl/&lt;br/&gt;&lt;br/&gt;💡 &lt;b&gt;Mẹo xem TOÀN BỘ cấu hình đang chạy thực tế:&lt;/b&gt;&lt;br/&gt;Chạy lệnh sau trên Linux để gộp tất cả các file cấu hình included thành 1 nội dung duy nhất:&lt;br/&gt;&lt;code&gt;nginx -T&lt;/code&gt;"]
-end
+    Nginx_Gateway --&gt; Backend_API[💻 Backend API]
 
-%% Nối thẻ ghi chú vào Nginx Gateway bằng nét đứt
-Nginx_Gateway -.- Docs_Box
+    subgraph Docs_Box [📌 Các vị trí file cấu hình cần kiểm tra]
+        direction TB
+        InfoCard["&lt;b&gt;Thư mục bao hàm phổ biến:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;• /etc/nginx/conf.d/*.conf"]
+    end
 
-%% Định dạng màu sắc
-style Docs_Box fill:#f8f9fa,stroke:#0d6efd,stroke-width:1px
-style InfoCard fill:#ffffff,stroke:#e0e0e0,text-align:left
-</code></pre>
+    Nginx_Gateway -.- Docs_Box
+
+    style Docs_Box fill:#f8f9fa,stroke:#0d6efd,stroke-width:1px
+    style InfoCard fill:#ffffff,stroke:#e0e0e0,text-align:left</code></pre>
 
 
 
